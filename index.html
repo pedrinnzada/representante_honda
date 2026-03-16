@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paulo Henrique | Representante Comercial Honda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- FLOATING CHAT -->
+<div class="chat-float">
+  <div class="chat-bubble" id="chatBubble">
+    <div class="chat-bubble-title">💬 Como posso ajudar?</div>
+    <div class="chat-options" id="chatOptions">
+      <button class="chat-option" onclick="showAnswer('contratar')">Como contratar o serviço?</button>
+      <button class="chat-option" onclick="showAnswer('representacao')">Como funciona a representação?</button>
+      <button class="chat-option" onclick="showAnswer('contato')">Como entrar em contato?</button>
+    </div>
+    <div class="chat-answer" id="chatAnswer"></div>
+    <button class="chat-back" id="chatBack" style="display:none" onclick="showOptions()">← Outras perguntas</button>
+  </div>
+  <button class="chat-trigger" id="chatTrigger" onclick="toggleChat()">
+    <div class="chat-notification">!</div>
+    <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+  </button>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">Início</a>
+  <a href="#sobre" onclick="closeMobile()">Sobre</a>
+  <a href="#projetos" onclick="closeMobile()">Projetos</a>
+  <a href="#depoimentos" onclick="closeMobile()">Depoimentos</a>
+  <a href="#contato" onclick="closeMobile()">Contato</a>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container">
+    <nav>
+      <a href="#inicio" class="logo">
+        <div class="logo-badge">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name"> Paulo Henrique </span>
+          <span class="logo-role">Rep. Comercial Honda</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio">
+  <div id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-accent"></div>
+    <div class="hero-line"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge reveal">
+            <div class="hero-badge-dot"></div>
+            <span>Representante Oficial Honda</span>
+          </div>
+          <h1 class="hero-name reveal" style="transition-delay:0.1s">
+            <span class="first">PAULO</span>
+            <span class="last">HENRIQUE</span>
+          </h1>
+          <div class="hero-role reveal" style="transition-delay:0.2s">Representante Comercial Honda</div>
+          <p class="hero-description reveal" style="transition-delay:0.3s">
+            Profissional especializado em representação comercial Honda, oferecendo soluções confiáveis, atendimento dedicado e resultados para empresas e clientes.
+          </p>
+          <div class="hero-actions reveal" style="transition-delay:0.4s">
+            <a href="#contato" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              Entrar em contato
+            </a>
+            <a href="#projetos" class="btn btn-outline">
+              Ver projetos
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+            </a>
+          </div>
+          <div class="hero-stats reveal" style="transition-delay:0.5s">
+            <div class="stat-item">
+              <div class="stat-number">10<span>+</span></div>
+              <div class="stat-label">Anos de exp.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">200<span>+</span></div>
+              <div class="stat-label">Clientes</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50<span>+</span></div>
+              <div class="stat-label">Projetos</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal-right" style="transition-delay:0.2s">
+          <div class="hero-photo-frame">
+            <div class="hero-photo-bg"></div>
+            <div class="hero-photo-border"></div>
+            <div class="hero-photo-border-2"></div>
+            <div class="photo-placeholder">
+            <img src="rep.jpeg" alt="Foto do Representante Paulo Henrique">
+              <p>Foto do Representante</p>
+            </div>
+            <div class="hero-floating-badge">
+              <div class="badge-title">HONDA</div>
+              <div class="badge-sub">Representante Oficial</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-image reveal-left">
+        <div class="sobre-red-bar"></div>
+        <div class="sobre-photo">
+          <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        </div>
+        <div class="sobre-accent-line"></div>
+      </div>
+      <div class="sobre-content reveal-right">
+        <div class="section-label">Conheça o profissional</div>
+        <h2 class="section-title">SOBRE <span>MIM</span></h2>
+        <p class="sobre-bio">
+          Com mais de 10 anos de experiência no mercado automotivo, atuo como representante comercial Honda, conectando clientes às melhores soluções e oportunidades do setor. Meu compromisso é oferecer um atendimento personalizado, transparente e eficiente, construindo relacionamentos de longo prazo baseados na confiança.
+        </p>
+        <p class="sobre-bio">
+          Especializado em intermediação de negócios e consultoria comercial, trabalho para garantir que cada cliente obtenha o máximo valor em suas aquisições, sempre com o suporte e a seriedade que a marca Honda exige.
+        </p>
+        <div class="sobre-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>Certificado Honda</h4>
+              <p>Representante autorizado e certificado pela Honda.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>200+ Clientes</h4>
+              <p>Portfólio consolidado de clientes satisfeitos.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>Atendimento VIP</h4>
+              <p>Suporte personalizado para cada cliente.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>10+ Anos</h4>
+              <p>Décadas de experiência no setor automotivo.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contato" class="btn btn-primary">Fale comigo</a>
+        <div class="sobre-signature">Paulo Henrique</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="servicos-header reveal">
+      <div class="section-label">O que ofereço</div>
+      <h2 class="section-title">MEUS <span>SERVIÇOS</span></h2>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card reveal" style="transition-delay:0.1s">
+        <div class="servico-number">01</div>
+        <div class="servico-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 6h-2.18c.07-.44.18-.88.18-1.35 0-2.59-2.1-4.65-4.65-4.65-1.53 0-2.9.71-3.81 1.83L8 3.5l-1.54-1.67C5.56 0.71 4.18 0 2.65 0 .1 0-2 2.06-2 4.65c0 .47.11.91.18 1.35H-2c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h24c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z"/></svg>
+        </div>
+        <h3>Representação Comercial Honda</h3>
+        <p>Representação oficial da marca Honda, conectando clientes aos produtos e soluções da linha automotiva com excelência e credibilidade.</p>
+      </div>
+      <div class="servico-card reveal" style="transition-delay:0.2s">
+        <div class="servico-number">02</div>
+        <div class="servico-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93V18h-2v1.93C7.06 19.44 4.56 16.94 4.07 14H6v-2H4.07C4.56 9.06 7.06 6.56 10 6.07V8h2V6.07c2.94.49 5.44 2.99 5.93 5.93H16v2h1.93c-.49 2.94-2.99 5.44-5.93 5.93z"/></svg>
+        </div>
+        <h3>Intermediação de Negócios</h3>
+        <p>Facilitação de transações comerciais e parcerias estratégicas, atuando como elo entre empresas, distribuidoras e consumidores finais.</p>
+      </div>
+      <div class="servico-card reveal" style="transition-delay:0.3s">
+        <div class="servico-number">03</div>
+        <div class="servico-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+        </div>
+        <h3>Atendimento Personalizado</h3>
+        <p>Atendimento dedicado e individualizado para cada cliente, compreendendo necessidades específicas e oferecendo as melhores soluções disponíveis.</p>
+      </div>
+      <div class="servico-card reveal" style="transition-delay:0.4s">
+        <div class="servico-number">04</div>
+        <div class="servico-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+        </div>
+        <h3>Consultoria Comercial</h3>
+        <p>Consultoria especializada para otimização de processos comerciais, análise de mercado e estratégias de crescimento no setor automotivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+  <div class="container">
+    <div class="projetos-header">
+      <div class="reveal">
+        <div class="section-label">Portfólio</div>
+        <h2 class="section-title">PROJETOS <span>REALIZADOS</span></h2>
+      </div>
+      <a href="#contato" class="btn btn-outline reveal">Ver todos</a>
+    </div>
+    <div class="projetos-grid">
+      <div class="projeto-card reveal">
+        <div class="projeto-img">
+          <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+          <div class="projeto-img-overlay"></div>
+        </div>
+        <div class="projeto-info">
+          <div class="projeto-tag">Parceria Estratégica</div>
+          <h3>Expansão Honda Minas Gerais</h3>
+          <p>Desenvolvimento de rede de distribuição e parcerias comerciais em toda a região de Minas Gerais, resultando em aumento de 35% nas vendas.</p>
+          <a href="#contato" class="projeto-btn">
+            Ver detalhes
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="projeto-card reveal" style="transition-delay:0.1s">
+        <div class="projeto-img">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <div class="projeto-img-overlay"></div>
+        </div>
+        <div class="projeto-info">
+          <div class="projeto-tag">Consultoria</div>
+          <h3>Projeto Frota Empresarial</h3>
+          <p>Consultoria para aquisição de frota Honda para grandes empresas, com negociação personalizada e suporte pós-venda.</p>
+          <a href="#contato" class="projeto-btn">
+            Ver detalhes
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="projeto-card reveal" style="transition-delay:0.2s">
+        <div class="projeto-img">
+          <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <div class="projeto-img-overlay"></div>
+        </div>
+        <div class="projeto-info">
+          <div class="projeto-tag">Relacionamento</div>
+          <h3>Programa VIP de Clientes</h3>
+          <p>Criação e gestão de programa de fidelidade para clientes recorrentes Honda, com benefícios exclusivos e atendimento preferencial.</p>
+          <a href="#contato" class="projeto-btn">
+            Ver detalhes
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="depoimentos-header reveal">
+      <div class="section-label">Feedbacks</div>
+      <h2 class="section-title">O QUE DIZEM <span>SOBRE MIM</span></h2>
+    </div>
+    <div class="carousel-wrapper reveal">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="depoimento-card">
+          <div class="depoimento-inner">
+            <div class="quote-mark">"</div>
+            <p class="depoimento-text">Excelente profissional, sempre prestando um atendimento rápido e confiável. Paulo superou todas as nossas expectativas na aquisição da frota da empresa. Recomendo sem hesitar!</p>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="depoimento-author">
+              <div class="author-avatar"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+              <div class="author-info">
+                <h4>Roberto Almeida</h4>
+                <p>Diretor, Transportes Almeida</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-inner">
+            <div class="quote-mark">"</div>
+            <p class="depoimento-text">A parceria com o Paulo transformou nossa operação. Seu conhecimento do mercado Honda e dedicação ao cliente são incomparáveis. Um verdadeiro profissional que faz a diferença.</p>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="depoimento-author">
+              <div class="author-avatar"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+              <div class="author-info">
+                <h4>Fernanda Costa</h4>
+                <p>CEO, Construtora FC</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-inner">
+            <div class="quote-mark">"</div>
+            <p class="depoimento-text">Profissionalismo e comprometimento são as palavras que definem o Paulo. Já indiquei para vários parceiros e todos ficaram encantados com o atendimento e resultados obtidos.</p>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="depoimento-author">
+              <div class="author-avatar"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+              <div class="author-info">
+                <h4>Marcelo Santos</h4>
+                <p>Sócio, Grupo Santos</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-inner">
+            <div class="quote-mark">"</div>
+            <p class="depoimento-text">Trabalhar com o Paulo foi uma experiência excepcional. Sua expertise no mercado Honda e capacidade de entender nossas necessidades resultou em uma negociação perfeita para toda a equipe.</p>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="depoimento-author">
+              <div class="author-avatar"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+              <div class="author-info">
+                <h4>Ana Paula Lima</h4>
+                <p>Gerente, Logística Lima</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-inner">
+            <div class="quote-mark">"</div>
+            <p class="depoimento-text">Desde o primeiro contato até a entrega, o Paulo demonstrou total comprometimento. Um profissional íntegro que coloca os interesses do cliente acima de tudo. Parceria de longa data!</p>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="depoimento-author">
+              <div class="author-avatar"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+              <div class="author-info">
+                <h4>Thiago Oliveira</h4>
+                <p>Fundador, TechDrive Solutions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" onclick="carouselPrev()">
+        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+      </button>
+      <button class="carousel-btn" onclick="carouselNext()">
+        <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="container">
+    <div class="contato-grid">
+      <div class="contato-info reveal-left">
+        <div class="section-label">Fale comigo</div>
+        <h2>ENTRE EM <span>CONTATO</span></h2>
+        <p>Entre em contato para saber mais sobre os serviços de representação comercial. Estou pronto para atendê-lo e encontrar a melhor solução para suas necessidades.</p>
+        <div class="contato-items">
+          <div class="contato-item">
+            <div class="contato-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>Telefone / WhatsApp</h4>
+              <p>(31) 98807-7126</p>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="contato-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>E-mail</h4>
+              <p>paulo.henrique@honda.com.br</p>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="contato-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <h4>Localização</h4>
+              <p>Belo Horizonte, Minas Gerais</p>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/5531988077126?text=Olá! Gostaria de saber mais sobre os serviços de representação comercial Honda." class="whatsapp-btn" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+      <div class="reveal-right">
+        <div class="contato-form" id="contactForm">
+          <div class="form-group">
+            <label>Nome completo</label>
+            <input type="text" placeholder="Seu nome" id="fname">
+          </div>
+          <div class="form-group">
+            <label>Telefone / WhatsApp</label>
+            <input type="tel" placeholder="(00) 00000-0000" id="fphone">
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" placeholder="seu@email.com" id="femail">
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea placeholder="Como posso ajudá-lo?" id="fmsg"></textarea>
+          </div>
+          <button class="form-btn" onclick="submitForm()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            Enviar mensagem
+          </button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <h3>✓ Mensagem enviada!</h3>
+          <p>Obrigado pelo contato. Retornarei em breve.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          <div class="logo-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Paulo Henrique</span>
+            <span class="logo-role">Rep. Comercial Honda</span>
+          </div>
+        </a>
+        <p>Representante comercial autorizado Honda com mais de 10 anos de experiência conectando clientes às melhores soluções do mercado automotivo.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/paulo_gestor_vendas/" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+          <a href="https://wa.me/5531988077126" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul class="footer-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul class="footer-links">
+          <li><a href="#servicos">Rep. Comercial</a></li>
+          <li><a href="#servicos">Intermediação</a></li>
+          <li><a href="#servicos">Atendimento VIP</a></li>
+          <li><a href="#servicos">Consultoria</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+5531988077126">(31) 98807-7126</a></li>
+          <li><a href="mailto:paulo@honda.com">paulo@honda.com</a></li>
+          <li><a href="#">BH, Minas Gerais</a></li>
+        </ul>
+        <a href="#contato" class="btn btn-primary" style="margin-top:20px; font-size:11px; padding:10px 20px">Fale comigo</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Paulo Henrique — Todos os direitos reservados</p>
+      <p>Desenvolvido com <span>♥</span> para Honda</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
